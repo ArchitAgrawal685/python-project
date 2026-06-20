@@ -34,20 +34,20 @@ These credentials are provided for demonstration and evaluation purposes only.
 
 ## Screenshots
 
-### Dashboard
+### Dashboard 
 
-![Dashboard](<img width="1907" height="1033" alt="Screenshot 2026-06-20 082236" src="https://github.com/user-attachments/assets/d9e15aa1-d2c2-4909-a6de-00a2bbb494dd" />
+<img width="1907" height="1033" alt="Screenshot 2026-06-20 082236" src="https://github.com/user-attachments/assets/d9e15aa1-d2c2-4909-a6de-00a2bbb494dd" />
 
 
 ### Transactions
 
-![Transactions](<img width="1902" height="1030" alt="Screenshot 2026-06-20 082256" src="https://github.com/user-attachments/assets/91c4c0f7-e258-475c-b55b-bea9d16762d6" />
+<img width="1902" height="1030" alt="Screenshot 2026-06-20 082256" src="https://github.com/user-attachments/assets/91c4c0f7-e258-475c-b55b-bea9d16762d6" />
 
 
 
 ### Login
 
-![Login](<img width="1890" height="990" alt="Screenshot 2026-06-20 082715" src="https://github.com/user-attachments/assets/34d68acc-a305-4bf7-8c44-7fba92ea77ac" />
+<img width="1890" height="990" alt="Screenshot 2026-06-20 082715" src="https://github.com/user-attachments/assets/34d68acc-a305-4bf7-8c44-7fba92ea77ac" />
 
 
 
