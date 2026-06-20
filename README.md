@@ -11,6 +11,16 @@ A massive, dual-backend enterprise expense tracking system designed for modern c
 ## 📖 Project Overview
 This project was built to demonstrate full-stack architecture, API symmetry, and enterprise-grade UI design. It allows users to track income and expenses, attach receipts, manage approval workflows, and export financial data, all while providing a flawless local-first capability.
 
+## Demo Login Credentials
+To access the application, use the following demo account:
+
+**Username:** demo
+
+**Password:** password
+
+These credentials are provided for demonstration and evaluation purposes only.
+
+
 ## ✨ Features
 - **Symmetric Architecture:** Choose to run the backend on Django or Flask without changing a single line of frontend code.
 - **Enterprise UI:** Custom glassmorphism design, smooth micro-animations, and Dark/Light mode support.
@@ -21,6 +31,26 @@ This project was built to demonstrate full-stack architecture, API symmetry, and
 - **Security:** JWT (JSON Web Tokens) based secure stateless authentication.
 
 ---
+
+## Screenshots
+
+### Dashboard
+
+![Dashboard](<img width="1907" height="1033" alt="Screenshot 2026-06-20 082236" src="https://github.com/user-attachments/assets/d9e15aa1-d2c2-4909-a6de-00a2bbb494dd" />
+
+
+### Transactions
+
+![Transactions](<img width="1902" height="1030" alt="Screenshot 2026-06-20 082256" src="https://github.com/user-attachments/assets/91c4c0f7-e258-475c-b55b-bea9d16762d6" />
+
+
+
+### Login
+
+![Login](<img width="1890" height="990" alt="Screenshot 2026-06-20 082715" src="https://github.com/user-attachments/assets/34d68acc-a305-4bf7-8c44-7fba92ea77ac" />
+
+
+
 
 ## 🛠️ Technologies Used
 
